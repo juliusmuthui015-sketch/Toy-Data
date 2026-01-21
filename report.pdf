@@ -1,0 +1,9 @@
+from reportlab.lib.pagesizes import letter
+from reportlab.pdfgen import canvas
+
+c = canvas.Canvas("report.pdf", pagesize=letter)
+c.drawString(100, 750, "Name: Julius Muthui")
+c.drawString(100, 730, "Batch Code: XYZ123")
+c.drawString(100, 710, "Date: Wed,21,Jan ")
+c.drawString(100, 690, "Submitted to: Entity")
+c.save()
